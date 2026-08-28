@@ -1,0 +1,1 @@
+{"name": "opencivic-frontend","version": "1.0.0","description": "OPENCIVIC - Frontend pour plateforme de gouvernance participative","main": "index.html","scripts": {"start": "npx http-server .","serve": "python -m http.server 8000"},"keywords": ["opencivic", "gouvernance", "participative", "togo"],"author": "Commune des Lacs 1","license": "MIT","devDependencies": {}}
