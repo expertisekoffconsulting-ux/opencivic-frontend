@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPENCIVIC — Espace Vie Citoyenne | Commune des Lacs 1</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+  body { background: #f5f7fa; color: #2c3e50; line-height: 1.6; }
+  .top-bar { background: #0f766e; color: white; padding: 8px 20px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+  .top-bar a { color: white; text-decoration: none; }
+  header { background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.08); position: sticky; top: 0; z-index: 100; }
+  .header-content { max-width: 1200px; margin: 0 auto; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .logo svg { width: 50px; height: 50px; }
+  .logo-text h1 { font-size: 20px; color: #0f766e; font-weight: bold; }
+  .logo-text p { font-size: 11px; color: #666; }
+  nav ul { display: flex; list-style: none; gap: 5px; flex-wrap: wrap; }
+  nav a { padding: 8px 12px; color: #2c3e50; text-decoration: none; border-radius: 6px; font-size: 13px; transition: 0.2s; }
+  nav a:hover { background: #e0f2f1; color: #0f766e; }
+  nav a.admin { background: #dc3545; color: white; }
+  nav a.whatsapp { background: #25D366; color: white; }
+  .hero { background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%); color: white; padding: 70px 20px; text-align: center; }
+  .hero h2 { font-size: 38px; margin-bottom: 15px; }
+  .hero p { font-size: 17px; max-width: 700px; margin: 0 auto 25px; opacity: 0.95; }
+  .hero-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { padding: 11px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: 0.2s; display: inline-block; border: none; cursor: pointer; font-size: 14px; }
+  .btn-primary { background: white; color: #0f766e; }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.15); }
+  .btn-secondary { background: transparent; color: white; border: 2px solid white; }
+  .btn-secondary:hover { background: white; color: #0f766e; }
+  .btn-whatsapp { background: #25D366; color: white; }
+  .btn-whatsapp:hover { background: #1da851; }
+  .stats { max-width: 1200px; margin: -35px auto 30px; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; position: relative; z-index: 10; }
+  .stat-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: center; }
+  .stat-number { font-size: 32px; font-weight: bold; color: #0f766e; }
+  .stat-label { color: #666; font-size: 13px; margin-top: 5px; }
+  section { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+  .section-title { text-align: center; margin-bottom: 35px; }
+  .section-title h2 { font-size: 28px; color: #0f766e; margin-bottom: 8px; }
+  .section-title p { color: #666; font-size: 15px; }
+  footer { background: #1a2332; color: white; padding: 40px 20px 15px; }
+  .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 25px; }
+  .footer-col h3 { color: #14b8a6; margin-bottom: 12px; font-size: 15px; }
+  .footer-col a { color: #ccc; text-decoration: none; font-size: 13px; }
+  .footer-col a:hover { color: white; }
+  .footer-bottom { max-width: 1200px; margin: 25px auto 0; padding-top: 15px; border-top: 1px solid #333; text-align: center; color: #888; font-size: 12px; }
+  @media (max-width: 768px) { nav ul { display: none; } .hero h2 { font-size: 26px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div>🏛️ Commune des Lacs 1 — République Togolaise</div>
+  <div>☎ +228 93 91 00 90 | ✉ <a href="mailto:bdc@lacs1.mairie.tg">bdc@lacs1.mairie.tg</a></div>
+</div>
+
+<header>
+  <div class="header-content">
+    <div class="logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" fill="#0f766e"/>
+        <text x="50" y="60" text-anchor="middle" font-size="24" font-weight="bold" fill="white">OC</text>
+      </svg>
+      <div class="logo-text">
+        <h1>OPENCIVIC</h1>
+        <p>Espace Vie Citoyenne — Commune des Lacs 1</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="accueil">
+  <h2>Votre voix fait avancer la ville</h2>
+  <p>Signalez, proposez, votez — tout depuis votre téléphone ou via WhatsApp. Le Bureau du Citoyen vous écoute et vous oriente.</p>
+  <div class="hero-buttons">
+    <a href="#signaler" class="btn btn-primary">📣 Faire un signalement</a>
+    <a href="#initiative" class="btn btn-secondary">💡 Proposer un projet</a>
+    <a href="#whatsapp" class="btn btn-whatsapp">📱 Via WhatsApp</a>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat-card"><div class="stat-number" id="statMois">128</div><div class="stat-label">Signalements ce mois</div></div>
+  <div class="stat-card"><div class="stat-number" id="statResolus">1 847</div><div class="stat-label">Dossiers résolus</div></div>
+  <div class="stat-card"><div class="stat-number" id="statDelai">6,2 j</div><div class="stat-label">Délai moyen</div></div>
+  <div class="stat-card"><div class="stat-number" id="statSatisfaction">91%</div><div class="stat-label">Satisfaction</div></div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-col">
+      <h3>🏛️ OPENCIVIC</h3>
+      <p>Espace Vie Citoyenne de la Commune des Lacs 1 — plateforme de gouvernance participative.</p>
+    </div>
+    <div class="footer-col">
+      <h3>Bureau du Citoyen</h3>
+      <p>📍 Maison de la Femme, Route N°2<br>☎ +228 93 91 00 90<br>✉ <a href="mailto:bdc@lacs1.mairie.tg">bdc@lacs1.mairie.tg</a></p>
+    </div>
+    <div class="footer-col">
+      <h3>Plateforme</h3>
+      <ul>
+        <li><a href="#signaler">Signaler</a></li>
+        <li><a href="#initiative">Initiatives</a></li>
+        <li><a href="#budget">Budget</a></li>
+        <li><a href="#whatsapp">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 Mairie de la Commune des Lacs 1 — OPENCIVIC · Prototype 🇹🇬</div>
+</footer>
+
+<script>
+const API_BASE = "http://localhost:5000/api";
+
+async function loadStats() {
+  try {
+    const res = await fetch(API_BASE + '/stats');
+    const data = await res.json();
+    if (data.success) {
+      const s = data.data.signalements;
+      document.getElementById('statMois').textContent = s.ceMois;
+      document.getElementById('statResolus').textContent = s.resolus.toLocaleString('fr-FR');
+      document.getElementById('statDelai').textContent = s.delaiMoyen + ' j';
+      document.getElementById('statSatisfaction').textContent = s.satisfaction + '%';
+    }
+  } catch(e) { console.error('Stats error', e); }
+}
+
+document.addEventListener('DOMContentLoaded', loadStats);
+</script>
+
+</body>
+</html>
